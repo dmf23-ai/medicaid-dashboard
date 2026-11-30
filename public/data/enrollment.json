@@ -3,520 +3,610 @@
     {
       "stateCode": "CA",
       "stateName": "California",
-      "enrollment": 11620075,
-      "enrollmentChange": -12.6,
+      "enrollment": 11631146,
+      "enrollmentChange": -12.1,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 1268516,
-      "medicaidEnrollment": 10351559
+      "month": 8,
+      "chipEnrollment": 1275293,
+      "medicaidEnrollment": 10355853
     },
     {
       "stateCode": "NY",
       "stateName": "New York",
-      "enrollment": 6328380,
-      "enrollmentChange": -3.4,
+      "enrollment": 6307493,
+      "enrollmentChange": -3.3,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 649920,
-      "medicaidEnrollment": 5678460
+      "month": 8,
+      "chipEnrollment": 650476,
+      "medicaidEnrollment": 5657017
     },
     {
       "stateCode": "TX",
       "stateName": "Texas",
-      "enrollment": 3891857,
-      "enrollmentChange": -6.7,
+      "enrollment": 3871280,
+      "enrollmentChange": -7.0,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 322811,
-      "medicaidEnrollment": 3569046
+      "month": 8,
+      "chipEnrollment": 318711,
+      "medicaidEnrollment": 3552569
     },
     {
       "stateCode": "FL",
       "stateName": "Florida",
-      "enrollment": 3558980,
-      "enrollmentChange": -3.1,
+      "enrollment": 3558150,
+      "enrollmentChange": -3.2,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 168337,
-      "medicaidEnrollment": 3390643
+      "month": 8,
+      "chipEnrollment": 169200,
+      "medicaidEnrollment": 3388950
     },
     {
       "stateCode": "PA",
       "stateName": "Pennsylvania",
-      "enrollment": 2937688,
-      "enrollmentChange": -3.2,
+      "enrollment": 2940408,
+      "enrollmentChange": -2.6,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 272473,
-      "medicaidEnrollment": 2665215
+      "month": 8,
+      "chipEnrollment": 274052,
+      "medicaidEnrollment": 2666356
     },
     {
       "stateCode": "IL",
       "stateName": "Illinois",
-      "enrollment": 2932242,
-      "enrollmentChange": -5.2,
+      "enrollment": 2934106,
+      "enrollmentChange": -4.8,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 382650,
-      "medicaidEnrollment": 2549592
+      "month": 8,
+      "chipEnrollment": 394244,
+      "medicaidEnrollment": 2539862
     },
     {
       "stateCode": "NC",
       "stateName": "North Carolina",
-      "enrollment": 2805936,
-      "enrollmentChange": -2.4,
+      "enrollment": 2802430,
+      "enrollmentChange": -2.3,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 350800,
-      "medicaidEnrollment": 2455136
+      "month": 8,
+      "chipEnrollment": 351098,
+      "medicaidEnrollment": 2451332
     },
     {
       "stateCode": "OH",
       "stateName": "Ohio",
-      "enrollment": 2576612,
-      "enrollmentChange": -7.2,
+      "enrollment": 2557661,
+      "enrollmentChange": -8.1,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 222783,
-      "medicaidEnrollment": 2353829
+      "month": 8,
+      "chipEnrollment": 219668,
+      "medicaidEnrollment": 2337993
     },
     {
       "stateCode": "MI",
       "stateName": "Michigan",
-      "enrollment": 2120547,
+      "enrollment": 2118946,
       "enrollmentChange": -8.8,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 160307,
-      "medicaidEnrollment": 1960240
+      "month": 8,
+      "chipEnrollment": 159863,
+      "medicaidEnrollment": 1959083
     },
     {
       "stateCode": "GA",
       "stateName": "Georgia",
-      "enrollment": 1813274,
-      "enrollmentChange": -4.2,
+      "enrollment": 1806618,
+      "enrollmentChange": -3.7,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 172323,
-      "medicaidEnrollment": 1640951
+      "month": 8,
+      "chipEnrollment": 171673,
+      "medicaidEnrollment": 1634945
     },
     {
       "stateCode": "WA",
       "stateName": "Washington",
-      "enrollment": 1778029,
+      "enrollment": 1773517,
       "enrollmentChange": -0.8,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 63197,
-      "medicaidEnrollment": 1714832
+      "month": 8,
+      "chipEnrollment": 63871,
+      "medicaidEnrollment": 1709646
     },
     {
       "stateCode": "NJ",
       "stateName": "New Jersey",
-      "enrollment": 1731415,
-      "enrollmentChange": -1.1,
+      "enrollment": 1726824,
+      "enrollmentChange": -1.3,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 261782,
-      "medicaidEnrollment": 1469633
+      "month": 8,
+      "chipEnrollment": 261637,
+      "medicaidEnrollment": 1465187
     },
     {
       "stateCode": "AZ",
       "stateName": "Arizona",
-      "enrollment": 1612623,
-      "enrollmentChange": -9.8,
+      "enrollment": 1608658,
+      "enrollmentChange": -8.7,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 111089,
-      "medicaidEnrollment": 1501534
+      "month": 8,
+      "chipEnrollment": 111034,
+      "medicaidEnrollment": 1497624
     },
     {
       "stateCode": "VA",
       "stateName": "Virginia",
-      "enrollment": 1604487,
-      "enrollmentChange": -6.2,
+      "enrollment": 1602777,
+      "enrollmentChange": -5.6,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 183060,
-      "medicaidEnrollment": 1421427
+      "month": 8,
+      "chipEnrollment": 182237,
+      "medicaidEnrollment": 1420540
     },
     {
       "stateCode": "MA",
       "stateName": "Massachusetts",
-      "enrollment": 1522233,
-      "enrollmentChange": -4.5,
+      "enrollment": 1524998,
+      "enrollmentChange": -4.2,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 172535,
-      "medicaidEnrollment": 1349698
+      "month": 8,
+      "chipEnrollment": 172729,
+      "medicaidEnrollment": 1352269
     },
     {
       "stateCode": "MD",
       "stateName": "Maryland",
-      "enrollment": 1386943,
+      "enrollment": 1384982,
       "enrollmentChange": -2.0,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 199538,
-      "medicaidEnrollment": 1187405
+      "month": 8,
+      "chipEnrollment": 204149,
+      "medicaidEnrollment": 1180833
     },
     {
       "stateCode": "TN",
       "stateName": "Tennessee",
-      "enrollment": 1381513,
-      "enrollmentChange": -3.6,
+      "enrollment": 1382363,
+      "enrollmentChange": -3.2,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 185874,
-      "medicaidEnrollment": 1195639
+      "month": 8,
+      "chipEnrollment": 187323,
+      "medicaidEnrollment": 1195040
     },
     {
       "stateCode": "IN",
       "stateName": "Indiana",
-      "enrollment": 1357110,
-      "enrollmentChange": -18.6,
+      "enrollment": 1319567,
+      "enrollmentChange": -19.6,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 114245,
-      "medicaidEnrollment": 1242865
+      "month": 8,
+      "chipEnrollment": 113631,
+      "medicaidEnrollment": 1205936
     },
     {
       "stateCode": "KY",
       "stateName": "Kentucky",
-      "enrollment": 1267530,
-      "enrollmentChange": -7.1,
+      "enrollment": 1273712,
+      "enrollmentChange": -6.3,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 118557,
-      "medicaidEnrollment": 1148973
+      "month": 8,
+      "chipEnrollment": 120385,
+      "medicaidEnrollment": 1153327
     },
     {
       "stateCode": "OR",
       "stateName": "Oregon",
-      "enrollment": 1266147,
-      "enrollmentChange": -3.6,
+      "enrollment": 1268093,
+      "enrollmentChange": -2.9,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 179126,
-      "medicaidEnrollment": 1087021
+      "month": 8,
+      "chipEnrollment": 179596,
+      "medicaidEnrollment": 1088497
     },
     {
       "stateCode": "LA",
       "stateName": "Louisiana",
-      "enrollment": 1253809,
-      "enrollmentChange": -13.7,
+      "enrollment": 1249673,
+      "enrollmentChange": -13.5,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 126481,
-      "medicaidEnrollment": 1127328
+      "month": 8,
+      "chipEnrollment": 125422,
+      "medicaidEnrollment": 1124251
     },
     {
       "stateCode": "MO",
       "stateName": "Missouri",
-      "enrollment": 1246951,
-      "enrollmentChange": 0.6,
+      "enrollment": 1244954,
+      "enrollmentChange": -0.2,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 136561,
-      "medicaidEnrollment": 1110390
+      "month": 8,
+      "chipEnrollment": 137546,
+      "medicaidEnrollment": 1107408
     },
     {
       "stateCode": "CO",
       "stateName": "Colorado",
-      "enrollment": 1190986,
-      "enrollmentChange": -1.7,
+      "enrollment": 1190992,
+      "enrollmentChange": -1.4,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 135370,
-      "medicaidEnrollment": 1055616
+      "month": 8,
+      "chipEnrollment": 133263,
+      "medicaidEnrollment": 1057729
     },
     {
       "stateCode": "MN",
       "stateName": "Minnesota",
-      "enrollment": 1133003,
-      "enrollmentChange": -2.3,
+      "enrollment": 1132378,
+      "enrollmentChange": -2.4,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 3723,
-      "medicaidEnrollment": 1129280
+      "month": 8,
+      "chipEnrollment": 3619,
+      "medicaidEnrollment": 1128759
     },
     {
       "stateCode": "WI",
       "stateName": "Wisconsin",
-      "enrollment": 1107324,
-      "enrollmentChange": -1.7,
+      "enrollment": 1107205,
+      "enrollmentChange": -1.5,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 97006,
-      "medicaidEnrollment": 1010318
+      "month": 8,
+      "chipEnrollment": 96884,
+      "medicaidEnrollment": 1010321
     },
     {
       "stateCode": "OK",
       "stateName": "Oklahoma",
-      "enrollment": 996679,
-      "enrollmentChange": -0.5,
+      "enrollment": 999806,
+      "enrollmentChange": 0.8,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 78836,
-      "medicaidEnrollment": 917843
+      "month": 8,
+      "chipEnrollment": 79743,
+      "medicaidEnrollment": 920063
     },
     {
       "stateCode": "SC",
       "stateName": "South Carolina",
-      "enrollment": 954644,
-      "enrollmentChange": -5.8,
+      "enrollment": 950839,
+      "enrollmentChange": -5.7,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 111018,
-      "medicaidEnrollment": 843626
+      "month": 8,
+      "chipEnrollment": 110570,
+      "medicaidEnrollment": 840269
     },
     {
       "stateCode": "AL",
       "stateName": "Alabama",
-      "enrollment": 929658,
+      "enrollment": 931926,
       "enrollmentChange": -0.7,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 199780,
-      "medicaidEnrollment": 729878
+      "month": 8,
+      "chipEnrollment": 200968,
+      "medicaidEnrollment": 730958
     },
     {
       "stateCode": "CT",
       "stateName": "Connecticut",
-      "enrollment": 892878,
-      "enrollmentChange": -2.4,
+      "enrollment": 891061,
+      "enrollmentChange": -2.5,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 25165,
-      "medicaidEnrollment": 867713
+      "month": 8,
+      "chipEnrollment": 24954,
+      "medicaidEnrollment": 866107
     },
     {
       "stateCode": "AR",
       "stateName": "Arkansas",
-      "enrollment": 776494,
-      "enrollmentChange": -4.7,
+      "enrollment": 784380,
+      "enrollmentChange": -3.2,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 79921,
-      "medicaidEnrollment": 696573
+      "month": 8,
+      "chipEnrollment": 80748,
+      "medicaidEnrollment": 703632
     },
     {
       "stateCode": "NV",
       "stateName": "Nevada",
-      "enrollment": 712395,
-      "enrollmentChange": -4.9,
+      "enrollment": 708451,
+      "enrollmentChange": -4.6,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 45080,
-      "medicaidEnrollment": 667315
+      "month": 8,
+      "chipEnrollment": 44208,
+      "medicaidEnrollment": 664243
     },
     {
       "stateCode": "IA",
       "stateName": "Iowa",
-      "enrollment": 676030,
-      "enrollmentChange": 1.7,
+      "enrollment": 676312,
+      "enrollmentChange": 1.5,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 82012,
-      "medicaidEnrollment": 594018
+      "month": 8,
+      "chipEnrollment": 81287,
+      "medicaidEnrollment": 595025
     },
     {
       "stateCode": "NM",
       "stateName": "New Mexico",
-      "enrollment": 671875,
-      "enrollmentChange": -3.3,
+      "enrollment": 671218,
+      "enrollmentChange": -2.8,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 42059,
-      "medicaidEnrollment": 629816
+      "month": 8,
+      "chipEnrollment": 42224,
+      "medicaidEnrollment": 628994
     },
     {
       "stateCode": "MS",
       "stateName": "Mississippi",
-      "enrollment": 583988,
+      "enrollment": 583675,
       "enrollmentChange": -1.5,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 83676,
-      "medicaidEnrollment": 500312
+      "month": 8,
+      "chipEnrollment": 84044,
+      "medicaidEnrollment": 499631
     },
     {
       "stateCode": "WV",
       "stateName": "West Virginia",
-      "enrollment": 484115,
-      "enrollmentChange": -3.4,
+      "enrollment": 483424,
+      "enrollmentChange": -3.1,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 39463,
-      "medicaidEnrollment": 444652
+      "month": 8,
+      "chipEnrollment": 39517,
+      "medicaidEnrollment": 443907
     },
     {
       "stateCode": "KS",
       "stateName": "Kansas",
-      "enrollment": 393135,
-      "enrollmentChange": -2.1,
+      "enrollment": 395112,
+      "enrollmentChange": -1.5,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 70713,
-      "medicaidEnrollment": 322422
+      "month": 8,
+      "chipEnrollment": 70741,
+      "medicaidEnrollment": 324371
     },
     {
       "stateCode": "HI",
       "stateName": "Hawaii",
-      "enrollment": 391028,
+      "enrollment": 389785,
       "enrollmentChange": -0.5,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 26888,
-      "medicaidEnrollment": 364140
+      "month": 8,
+      "chipEnrollment": 27051,
+      "medicaidEnrollment": 362734
     },
     {
       "stateCode": "NE",
       "stateName": "Nebraska",
-      "enrollment": 329920,
-      "enrollmentChange": -1.9,
+      "enrollment": 327606,
+      "enrollmentChange": -2.3,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 36977,
-      "medicaidEnrollment": 292943
+      "month": 8,
+      "chipEnrollment": 37197,
+      "medicaidEnrollment": 290409
     },
     {
       "stateCode": "ME",
       "stateName": "Maine",
-      "enrollment": 326451,
-      "enrollmentChange": -4.4,
+      "enrollment": 325672,
+      "enrollmentChange": -4.6,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 26126,
-      "medicaidEnrollment": 300325
+      "month": 8,
+      "chipEnrollment": 26293,
+      "medicaidEnrollment": 299379
     },
     {
       "stateCode": "UT",
       "stateName": "Utah",
-      "enrollment": 321448,
-      "enrollmentChange": -3.9,
+      "enrollment": 320668,
+      "enrollmentChange": -3.8,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 33302,
-      "medicaidEnrollment": 288146
+      "month": 8,
+      "chipEnrollment": 33134,
+      "medicaidEnrollment": 287534
     },
     {
       "stateCode": "ID",
       "stateName": "Idaho",
-      "enrollment": 306334,
-      "enrollmentChange": -2.5,
+      "enrollment": 305879,
+      "enrollmentChange": -2.0,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 18862,
-      "medicaidEnrollment": 287472
+      "month": 8,
+      "chipEnrollment": 18776,
+      "medicaidEnrollment": 287103
     },
     {
       "stateCode": "RI",
       "stateName": "Rhode Island",
-      "enrollment": 284624,
-      "enrollmentChange": -7.2,
+      "enrollment": 280415,
+      "enrollmentChange": -8.0,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 33432,
-      "medicaidEnrollment": 251192
+      "month": 8,
+      "chipEnrollment": 33787,
+      "medicaidEnrollment": 246628
     },
     {
       "stateCode": "DC",
       "stateName": "District of Columbia",
-      "enrollment": 237183,
+      "enrollment": 236082,
       "enrollmentChange": -8.0,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 15746,
-      "medicaidEnrollment": 221437
+      "month": 8,
+      "chipEnrollment": 15618,
+      "medicaidEnrollment": 220464
     },
     {
       "stateCode": "DE",
       "stateName": "Delaware",
-      "enrollment": 234077,
-      "enrollmentChange": -4.3,
+      "enrollment": 232939,
+      "enrollmentChange": -4.6,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 13485,
-      "medicaidEnrollment": 220592
+      "month": 8,
+      "chipEnrollment": 13429,
+      "medicaidEnrollment": 219510
     },
     {
       "stateCode": "MT",
       "stateName": "Montana",
-      "enrollment": 205223,
-      "enrollmentChange": -3.9,
+      "enrollment": 202363,
+      "enrollmentChange": -4.3,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 20714,
-      "medicaidEnrollment": 184509
+      "month": 8,
+      "chipEnrollment": 14868,
+      "medicaidEnrollment": 187495
     },
     {
       "stateCode": "AK",
       "stateName": "Alaska",
-      "enrollment": 198951,
-      "enrollmentChange": -4.5,
+      "enrollment": 197491,
+      "enrollmentChange": -4.0,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 12076,
-      "medicaidEnrollment": 186875
+      "month": 8,
+      "chipEnrollment": 12055,
+      "medicaidEnrollment": 185436
     },
     {
       "stateCode": "NH",
       "stateName": "New Hampshire",
-      "enrollment": 167288,
-      "enrollmentChange": -9.2,
+      "enrollment": 166861,
+      "enrollmentChange": -8.3,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 18657,
-      "medicaidEnrollment": 148631
+      "month": 8,
+      "chipEnrollment": 18694,
+      "medicaidEnrollment": 148167
     },
     {
       "stateCode": "VT",
       "stateName": "Vermont",
-      "enrollment": 144684,
-      "enrollmentChange": -6.3,
+      "enrollment": 144080,
+      "enrollmentChange": -6.4,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 5608,
-      "medicaidEnrollment": 139076
+      "month": 8,
+      "chipEnrollment": 5349,
+      "medicaidEnrollment": 138731
     },
     {
       "stateCode": "SD",
       "stateName": "South Dakota",
-      "enrollment": 138342,
-      "enrollmentChange": -0.6,
+      "enrollment": 138365,
+      "enrollmentChange": 1.1,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 14404,
-      "medicaidEnrollment": 123938
+      "month": 8,
+      "chipEnrollment": 14522,
+      "medicaidEnrollment": 123843
     },
     {
       "stateCode": "ND",
       "stateName": "North Dakota",
-      "enrollment": 104245,
-      "enrollmentChange": -1.1,
+      "enrollment": 103483,
+      "enrollmentChange": -1.7,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 5296,
-      "medicaidEnrollment": 98949
+      "month": 8,
+      "chipEnrollment": 5223,
+      "medicaidEnrollment": 98260
     },
     {
       "stateCode": "WY",
       "stateName": "Wyoming",
-      "enrollment": 59127,
-      "enrollmentChange": -3.6,
+      "enrollment": 58925,
+      "enrollmentChange": -3.1,
       "year": 2026,
-      "month": 7,
-      "chipEnrollment": 6093,
-      "medicaidEnrollment": 53034
+      "month": 8,
+      "chipEnrollment": 6151,
+      "medicaidEnrollment": 52774
     }
   ],
   "national": {
-    "totalEnrollment": 72946510,
+    "totalEnrollment": 72825749,
     "statesReporting": 51,
-    "latestPeriod": "2026-07"
+    "latestPeriod": "2026-08"
   },
   "trends": {
+    "OR": [
+      {
+        "month": "2024-11",
+        "value": 1306387
+      },
+      {
+        "month": "2024-12",
+        "value": 1311535
+      },
+      {
+        "month": "2025-01",
+        "value": 1309088
+      },
+      {
+        "month": "2025-02",
+        "value": 1313864
+      },
+      {
+        "month": "2025-03",
+        "value": 1304085
+      },
+      {
+        "month": "2025-04",
+        "value": 1312501
+      },
+      {
+        "month": "2025-05",
+        "value": 1316564
+      },
+      {
+        "month": "2025-06",
+        "value": 1319886
+      },
+      {
+        "month": "2025-07",
+        "value": 1313711
+      },
+      {
+        "month": "2025-08",
+        "value": 1305313
+      },
+      {
+        "month": "2025-09",
+        "value": 1304963
+      },
+      {
+        "month": "2025-10",
+        "value": 1303752
+      },
+      {
+        "month": "2025-11",
+        "value": 1302888
+      },
+      {
+        "month": "2025-12",
+        "value": 1303114
+      },
+      {
+        "month": "2026-01",
+        "value": 1297017
+      },
+      {
+        "month": "2026-02",
+        "value": 1288913
+      },
+      {
+        "month": "2026-03",
+        "value": 1284261
+      },
+      {
+        "month": "2026-04",
+        "value": 1275661
+      },
+      {
+        "month": "2026-05",
+        "value": 1271996
+      },
+      {
+        "month": "2026-06",
+        "value": 1264858
+      },
+      {
+        "month": "2026-07",
+        "value": 1266147
+      },
+      {
+        "month": "2026-08",
+        "value": 1268093
+      }
+    ],
     "PA": [
       {
         "month": "2024-11",
@@ -601,6 +691,10 @@
       {
         "month": "2026-07",
         "value": 2937688
+      },
+      {
+        "month": "2026-08",
+        "value": 2940408
       }
     ],
     "RI": [
@@ -687,6 +781,10 @@
       {
         "month": "2026-07",
         "value": 284624
+      },
+      {
+        "month": "2026-08",
+        "value": 280415
       }
     ],
     "SC": [
@@ -773,6 +871,10 @@
       {
         "month": "2026-07",
         "value": 954644
+      },
+      {
+        "month": "2026-08",
+        "value": 950839
       }
     ],
     "SD": [
@@ -859,6 +961,10 @@
       {
         "month": "2026-07",
         "value": 138342
+      },
+      {
+        "month": "2026-08",
+        "value": 138365
       }
     ],
     "TN": [
@@ -945,6 +1051,10 @@
       {
         "month": "2026-07",
         "value": 1381513
+      },
+      {
+        "month": "2026-08",
+        "value": 1382363
       }
     ],
     "TX": [
@@ -1031,6 +1141,10 @@
       {
         "month": "2026-07",
         "value": 3891857
+      },
+      {
+        "month": "2026-08",
+        "value": 3871280
       }
     ],
     "UT": [
@@ -1117,6 +1231,10 @@
       {
         "month": "2026-07",
         "value": 321448
+      },
+      {
+        "month": "2026-08",
+        "value": 320668
       }
     ],
     "VA": [
@@ -1203,6 +1321,10 @@
       {
         "month": "2026-07",
         "value": 1604487
+      },
+      {
+        "month": "2026-08",
+        "value": 1602777
       }
     ],
     "VT": [
@@ -1289,6 +1411,10 @@
       {
         "month": "2026-07",
         "value": 144684
+      },
+      {
+        "month": "2026-08",
+        "value": 144080
       }
     ],
     "WA": [
@@ -1375,6 +1501,10 @@
       {
         "month": "2026-07",
         "value": 1778029
+      },
+      {
+        "month": "2026-08",
+        "value": 1773517
       }
     ],
     "WI": [
@@ -1461,6 +1591,10 @@
       {
         "month": "2026-07",
         "value": 1107324
+      },
+      {
+        "month": "2026-08",
+        "value": 1107205
       }
     ],
     "WV": [
@@ -1547,6 +1681,10 @@
       {
         "month": "2026-07",
         "value": 484115
+      },
+      {
+        "month": "2026-08",
+        "value": 483424
       }
     ],
     "WY": [
@@ -1633,6 +1771,10 @@
       {
         "month": "2026-07",
         "value": 59127
+      },
+      {
+        "month": "2026-08",
+        "value": 58925
       }
     ],
     "AK": [
@@ -1719,6 +1861,10 @@
       {
         "month": "2026-07",
         "value": 198951
+      },
+      {
+        "month": "2026-08",
+        "value": 197491
       }
     ],
     "AL": [
@@ -1805,6 +1951,10 @@
       {
         "month": "2026-07",
         "value": 929658
+      },
+      {
+        "month": "2026-08",
+        "value": 931926
       }
     ],
     "AR": [
@@ -1891,6 +2041,10 @@
       {
         "month": "2026-07",
         "value": 776494
+      },
+      {
+        "month": "2026-08",
+        "value": 784380
       }
     ],
     "AZ": [
@@ -1977,6 +2131,10 @@
       {
         "month": "2026-07",
         "value": 1612623
+      },
+      {
+        "month": "2026-08",
+        "value": 1608658
       }
     ],
     "CA": [
@@ -2063,6 +2221,10 @@
       {
         "month": "2026-07",
         "value": 11620075
+      },
+      {
+        "month": "2026-08",
+        "value": 11631146
       }
     ],
     "CO": [
@@ -2149,6 +2311,10 @@
       {
         "month": "2026-07",
         "value": 1190986
+      },
+      {
+        "month": "2026-08",
+        "value": 1190992
       }
     ],
     "CT": [
@@ -2235,6 +2401,10 @@
       {
         "month": "2026-07",
         "value": 892878
+      },
+      {
+        "month": "2026-08",
+        "value": 891061
       }
     ],
     "DC": [
@@ -2321,6 +2491,10 @@
       {
         "month": "2026-07",
         "value": 237183
+      },
+      {
+        "month": "2026-08",
+        "value": 236082
       }
     ],
     "DE": [
@@ -2407,6 +2581,10 @@
       {
         "month": "2026-07",
         "value": 234077
+      },
+      {
+        "month": "2026-08",
+        "value": 232939
       }
     ],
     "FL": [
@@ -2493,6 +2671,10 @@
       {
         "month": "2026-07",
         "value": 3558980
+      },
+      {
+        "month": "2026-08",
+        "value": 3558150
       }
     ],
     "GA": [
@@ -2579,6 +2761,10 @@
       {
         "month": "2026-07",
         "value": 1813274
+      },
+      {
+        "month": "2026-08",
+        "value": 1806618
       }
     ],
     "HI": [
@@ -2665,6 +2851,10 @@
       {
         "month": "2026-07",
         "value": 391028
+      },
+      {
+        "month": "2026-08",
+        "value": 389785
       }
     ],
     "IA": [
@@ -2751,6 +2941,10 @@
       {
         "month": "2026-07",
         "value": 676030
+      },
+      {
+        "month": "2026-08",
+        "value": 676312
       }
     ],
     "ID": [
@@ -2837,6 +3031,10 @@
       {
         "month": "2026-07",
         "value": 306334
+      },
+      {
+        "month": "2026-08",
+        "value": 305879
       }
     ],
     "IL": [
@@ -2923,6 +3121,10 @@
       {
         "month": "2026-07",
         "value": 2932242
+      },
+      {
+        "month": "2026-08",
+        "value": 2934106
       }
     ],
     "IN": [
@@ -3009,6 +3211,10 @@
       {
         "month": "2026-07",
         "value": 1357110
+      },
+      {
+        "month": "2026-08",
+        "value": 1319567
       }
     ],
     "KS": [
@@ -3095,6 +3301,10 @@
       {
         "month": "2026-07",
         "value": 393135
+      },
+      {
+        "month": "2026-08",
+        "value": 395112
       }
     ],
     "KY": [
@@ -3181,6 +3391,10 @@
       {
         "month": "2026-07",
         "value": 1267530
+      },
+      {
+        "month": "2026-08",
+        "value": 1273712
       }
     ],
     "LA": [
@@ -3267,6 +3481,10 @@
       {
         "month": "2026-07",
         "value": 1253809
+      },
+      {
+        "month": "2026-08",
+        "value": 1249673
       }
     ],
     "MA": [
@@ -3353,6 +3571,10 @@
       {
         "month": "2026-07",
         "value": 1522233
+      },
+      {
+        "month": "2026-08",
+        "value": 1524998
       }
     ],
     "MD": [
@@ -3439,6 +3661,10 @@
       {
         "month": "2026-07",
         "value": 1386943
+      },
+      {
+        "month": "2026-08",
+        "value": 1384982
       }
     ],
     "ME": [
@@ -3525,6 +3751,10 @@
       {
         "month": "2026-07",
         "value": 326451
+      },
+      {
+        "month": "2026-08",
+        "value": 325672
       }
     ],
     "MI": [
@@ -3611,6 +3841,10 @@
       {
         "month": "2026-07",
         "value": 2120547
+      },
+      {
+        "month": "2026-08",
+        "value": 2118946
       }
     ],
     "MN": [
@@ -3697,6 +3931,10 @@
       {
         "month": "2026-07",
         "value": 1133003
+      },
+      {
+        "month": "2026-08",
+        "value": 1132378
       }
     ],
     "MO": [
@@ -3783,6 +4021,10 @@
       {
         "month": "2026-07",
         "value": 1246951
+      },
+      {
+        "month": "2026-08",
+        "value": 1244954
       }
     ],
     "MS": [
@@ -3869,6 +4111,10 @@
       {
         "month": "2026-07",
         "value": 583988
+      },
+      {
+        "month": "2026-08",
+        "value": 583675
       }
     ],
     "MT": [
@@ -3955,6 +4201,10 @@
       {
         "month": "2026-07",
         "value": 205223
+      },
+      {
+        "month": "2026-08",
+        "value": 202363
       }
     ],
     "NC": [
@@ -4041,6 +4291,10 @@
       {
         "month": "2026-07",
         "value": 2805936
+      },
+      {
+        "month": "2026-08",
+        "value": 2802430
       }
     ],
     "ND": [
@@ -4127,6 +4381,10 @@
       {
         "month": "2026-07",
         "value": 104245
+      },
+      {
+        "month": "2026-08",
+        "value": 103483
       }
     ],
     "NE": [
@@ -4213,6 +4471,10 @@
       {
         "month": "2026-07",
         "value": 329920
+      },
+      {
+        "month": "2026-08",
+        "value": 327606
       }
     ],
     "NH": [
@@ -4299,6 +4561,10 @@
       {
         "month": "2026-07",
         "value": 167288
+      },
+      {
+        "month": "2026-08",
+        "value": 166861
       }
     ],
     "NJ": [
@@ -4385,6 +4651,10 @@
       {
         "month": "2026-07",
         "value": 1731415
+      },
+      {
+        "month": "2026-08",
+        "value": 1726824
       }
     ],
     "NM": [
@@ -4471,6 +4741,10 @@
       {
         "month": "2026-07",
         "value": 671875
+      },
+      {
+        "month": "2026-08",
+        "value": 671218
       }
     ],
     "NV": [
@@ -4557,6 +4831,10 @@
       {
         "month": "2026-07",
         "value": 712395
+      },
+      {
+        "month": "2026-08",
+        "value": 708451
       }
     ],
     "NY": [
@@ -4643,6 +4921,10 @@
       {
         "month": "2026-07",
         "value": 6328380
+      },
+      {
+        "month": "2026-08",
+        "value": 6307493
       }
     ],
     "OH": [
@@ -4729,6 +5011,10 @@
       {
         "month": "2026-07",
         "value": 2576612
+      },
+      {
+        "month": "2026-08",
+        "value": 2557661
       }
     ],
     "OK": [
@@ -4815,96 +5101,14 @@
       {
         "month": "2026-07",
         "value": 996679
-      }
-    ],
-    "OR": [
-      {
-        "month": "2024-11",
-        "value": 1306387
       },
       {
-        "month": "2024-12",
-        "value": 1311535
-      },
-      {
-        "month": "2025-01",
-        "value": 1309088
-      },
-      {
-        "month": "2025-02",
-        "value": 1313864
-      },
-      {
-        "month": "2025-03",
-        "value": 1304085
-      },
-      {
-        "month": "2025-04",
-        "value": 1312501
-      },
-      {
-        "month": "2025-05",
-        "value": 1316564
-      },
-      {
-        "month": "2025-06",
-        "value": 1319886
-      },
-      {
-        "month": "2025-07",
-        "value": 1313711
-      },
-      {
-        "month": "2025-08",
-        "value": 1305313
-      },
-      {
-        "month": "2025-09",
-        "value": 1304963
-      },
-      {
-        "month": "2025-10",
-        "value": 1303752
-      },
-      {
-        "month": "2025-11",
-        "value": 1302888
-      },
-      {
-        "month": "2025-12",
-        "value": 1303114
-      },
-      {
-        "month": "2026-01",
-        "value": 1297017
-      },
-      {
-        "month": "2026-02",
-        "value": 1288913
-      },
-      {
-        "month": "2026-03",
-        "value": 1284261
-      },
-      {
-        "month": "2026-04",
-        "value": 1275661
-      },
-      {
-        "month": "2026-05",
-        "value": 1271996
-      },
-      {
-        "month": "2026-06",
-        "value": 1264858
-      },
-      {
-        "month": "2026-07",
-        "value": 1266147
+        "month": "2026-08",
+        "value": 999806
       }
     ]
   },
-  "updated": "2026-11-29T14:54:40.275614",
+  "updated": "2026-11-30T18:05:18.389905",
   "source": "data.medicaid.gov",
-  "record_count": 2091
+  "record_count": 2193
 }

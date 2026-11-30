@@ -1,40 +1,40 @@
 {
-  "executiveSummary": "As of the latest reporting period, approximately 72,946,510 individuals are enrolled in Medicaid and CHIP programs across 51 states and territories. Total Medicaid expenditures stand at $215,903,780,451, with a national average per-enrollee cost of $2,960. Quality performance across the Core Set measures averages 65.6/100, with 10 states classified as high performers and 15 states requiring improvement attention.",
-  "texasSpotlight": "Texas currently has 3,891,857 Medicaid enrollees, making it one of the largest programs nationally. Year-over-year enrollment has changed by -6.7%. Texas's composite quality score of 62/100 places it in the moderate performance tier, below the national average of 65.6.",
+  "executiveSummary": "As of the latest reporting period, approximately 72,825,749 individuals are enrolled in Medicaid and CHIP programs across 51 states and territories. Total Medicaid expenditures stand at $215,903,780,451, with a national average per-enrollee cost of $2,965. Quality performance across the Core Set measures averages 65.6/100, with 10 states classified as high performers and 15 states requiring improvement attention.",
+  "texasSpotlight": "Texas currently has 3,871,280 Medicaid enrollees, making it one of the largest programs nationally. Year-over-year enrollment has changed by -7.0%. Texas's composite quality score of 62/100 places it in the moderate performance tier, below the national average of 65.6.",
   "alerts": [
     {
-      "title": "CA enrollment decrease: -12.6%",
+      "title": "CA enrollment decrease: -12.1%",
       "severity": "info",
-      "description": "California shows a 12.6% year-over-year enrollment decrease, significantly above the typical range.",
+      "description": "California shows a 12.1% year-over-year enrollment decrease, significantly above the typical range.",
       "states": [
         "CA"
       ],
       "category": "enrollment",
-      "timestamp": "2026-11-29T14:54:43.273715",
+      "timestamp": "2026-11-30T18:05:21.575944",
       "sourceLabel": "CMS Monthly Enrollment",
       "sourceUrl": "https://data.medicaid.gov/dataset/6165f45b-ca93-5bb5-9d06-db29c692a360"
     },
     {
-      "title": "IN enrollment decrease: -18.6%",
+      "title": "IN enrollment decrease: -19.6%",
       "severity": "warning",
-      "description": "Indiana shows a 18.6% year-over-year enrollment decrease, significantly above the typical range.",
+      "description": "Indiana shows a 19.6% year-over-year enrollment decrease, significantly above the typical range.",
       "states": [
         "IN"
       ],
       "category": "enrollment",
-      "timestamp": "2026-11-29T14:54:43.273715",
+      "timestamp": "2026-11-30T18:05:21.575944",
       "sourceLabel": "CMS Monthly Enrollment",
       "sourceUrl": "https://data.medicaid.gov/dataset/6165f45b-ca93-5bb5-9d06-db29c692a360"
     },
     {
-      "title": "LA enrollment decrease: -13.7%",
+      "title": "LA enrollment decrease: -13.5%",
       "severity": "info",
-      "description": "Louisiana shows a 13.7% year-over-year enrollment decrease, significantly above the typical range.",
+      "description": "Louisiana shows a 13.5% year-over-year enrollment decrease, significantly above the typical range.",
       "states": [
         "LA"
       ],
       "category": "enrollment",
-      "timestamp": "2026-11-29T14:54:43.273715",
+      "timestamp": "2026-11-30T18:05:21.575944",
       "sourceLabel": "CMS Monthly Enrollment",
       "sourceUrl": "https://data.medicaid.gov/dataset/6165f45b-ca93-5bb5-9d06-db29c692a360"
     },
@@ -46,7 +46,7 @@
         "FL"
       ],
       "category": "quality",
-      "timestamp": "2026-11-29T14:54:43.273715",
+      "timestamp": "2026-11-30T18:05:21.575944",
       "sourceLabel": "CMS Core Set Quality Measures",
       "sourceUrl": "https://www.medicaid.gov/medicaid/quality-of-care/performance-measurement/adult-and-child-health-care-quality-measures"
     }
@@ -55,8 +55,8 @@
     {
       "id": "insight-tx-enrollment",
       "rank": 1,
-      "title": "Texas Medicaid enrollment at 3,891,857 (-6.7% YoY)",
-      "summary": "Texas reports 3,891,857 enrollees in the latest CMS monthly snapshot, with a year-over-year change of -6.7%.",
+      "title": "Texas Medicaid enrollment at 3,871,280 (-7.0% YoY)",
+      "summary": "Texas reports 3,871,280 enrollees in the latest CMS monthly snapshot, with a year-over-year change of -7.0%.",
       "whyItMatters": "Enrollment movement directly affects Accenture's downstream work volume for Provider Communications and contact-center capacity planning.",
       "confidence": "high",
       "category": "operational",
@@ -67,7 +67,7 @@
       ],
       "source": "CMS Monthly Medicaid & CHIP Enrollment",
       "sourceUrl": "https://data.medicaid.gov/dataset/6165f45b-ca93-5bb5-9d06-db29c692a360",
-      "timestamp": "2026-11-29T14:54:43.273715"
+      "timestamp": "2026-11-30T18:05:21.575944"
     },
     {
       "id": "insight-tx-quality",
@@ -84,7 +84,7 @@
       ],
       "source": "CMS Core Set Quality Measures",
       "sourceUrl": "https://www.medicaid.gov/medicaid/quality-of-care/performance-measurement/adult-and-child-health-care-quality-measures",
-      "timestamp": "2026-11-29T14:54:43.273715"
+      "timestamp": "2026-11-30T18:05:21.575944"
     },
     {
       "id": "insight-tx-managedcare",
@@ -101,7 +101,7 @@
       ],
       "source": "CMS Managed Care Enrollment Summary",
       "sourceUrl": "https://data.medicaid.gov/dataset/52ed908b-0cb8-5dd2-846d-99d4af12b369",
-      "timestamp": "2026-11-29T14:54:43.273715"
+      "timestamp": "2026-11-30T18:05:21.575944"
     },
     {
       "id": "insight-regulatory",
@@ -116,7 +116,7 @@
       "relatedStates": [],
       "source": "Federal Register (CMS)",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/11/25/2026-24000/medicare-medicaid-and-childrens-health-insurance-programs-provider-enrollment-application-fee-amount",
-      "timestamp": "2026-11-29T14:54:43.273715"
+      "timestamp": "2026-11-30T18:05:21.575944"
     },
     {
       "id": "insight-procurement",
@@ -133,7 +133,7 @@
       ],
       "source": "Texas ESBD (HHSC)",
       "sourceUrl": "https://www.txsmartbuy.gov/esbd/HHS0018211",
-      "timestamp": "2026-11-29T14:54:43.273715"
+      "timestamp": "2026-11-30T18:05:21.575944"
     }
   ],
   "riskOpportunity": [
@@ -237,15 +237,15 @@
   "pulseMetrics": [
     {
       "label": "Enrollment",
-      "value": "3.89M",
-      "delta": "-6.7% YoY",
+      "value": "3.87M",
+      "delta": "-7.0% YoY",
       "deltaDirection": "down",
       "tooltip": "Total Texas Medicaid & CHIP enrollment (latest CMS monthly snapshot).",
       "sourceUrl": "https://data.medicaid.gov/dataset/6165f45b-ca93-5bb5-9d06-db29c692a360"
     },
     {
       "label": "12-Mo Delta",
-      "value": "-277,270",
+      "value": "-289,821",
       "delta": "vs peers",
       "deltaDirection": "neutral",
       "tooltip": "Absolute enrollment change over the last 12 months.",
@@ -253,7 +253,7 @@
     },
     {
       "label": "Per Enrollee",
-      "value": "$3,096",
+      "value": "$3,112",
       "delta": null,
       "deltaDirection": "neutral",
       "tooltip": "Average Medicaid spend per enrollee in Texas (CMS-64).",
@@ -300,7 +300,7 @@
       "sourceUrl": "https://www.hhs.texas.gov/"
     }
   ],
-  "updated": "2026-11-29T14:54:43.273715",
+  "updated": "2026-11-30T18:05:21.575944",
   "source": "template",
   "model": null
 }
