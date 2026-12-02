@@ -8,7 +8,7 @@
       "sourceUrl": "https://www.txsmartbuy.gov/esbd/HHS0018211",
       "category": "procurement",
       "relevance": "high",
-      "timestamp": "2026-11-30",
+      "timestamp": "2026-12-02",
       "affectedStates": [
         "TX"
       ]
@@ -21,7 +21,7 @@
       "sourceUrl": "https://www.txsmartbuy.gov/esbd/HHS0017108",
       "category": "procurement",
       "relevance": "high",
-      "timestamp": "2026-11-30",
+      "timestamp": "2026-12-02",
       "affectedStates": [
         "TX"
       ]
@@ -34,7 +34,7 @@
       "sourceUrl": "https://oig.hhs.gov/reports/",
       "category": "oig",
       "relevance": "medium",
-      "timestamp": "2026-11-30"
+      "timestamp": "2026-12-02"
     },
     {
       "id": "oig-workplan",
@@ -44,7 +44,7 @@
       "sourceUrl": "https://oig.hhs.gov/reports/work-plan/",
       "category": "oig",
       "relevance": "medium",
-      "timestamp": "2026-11-30"
+      "timestamp": "2026-12-02"
     },
     {
       "id": "ohiobuys-public",
@@ -54,7 +54,7 @@
       "sourceUrl": "https://ohiobuys.ohio.gov/page.aspx/en/rfp/request_browse_public",
       "category": "procurement",
       "relevance": "low",
-      "timestamp": "2026-11-30",
+      "timestamp": "2026-12-02",
       "affectedStates": [
         "OH"
       ]
@@ -164,6 +164,6 @@
     }
   },
   "errors": {},
-  "updated": "2026-11-30T18:05:20.563462",
+  "updated": "2026-12-02T00:55:59.091468",
   "source": "aggregated"
 }
