@@ -8,7 +8,7 @@
       "sourceUrl": "https://www.hhs.texas.gov/business/contracting-hhs",
       "category": "procurement",
       "relevance": "high",
-      "timestamp": "2026-12-04",
+      "timestamp": "2026-12-05",
       "affectedStates": [
         "TX"
       ]
@@ -21,7 +21,7 @@
       "sourceUrl": "https://oig.hhs.gov/reports/",
       "category": "oig",
       "relevance": "medium",
-      "timestamp": "2026-12-04"
+      "timestamp": "2026-12-05"
     },
     {
       "id": "oig-workplan",
@@ -31,7 +31,7 @@
       "sourceUrl": "https://oig.hhs.gov/reports/work-plan/",
       "category": "oig",
       "relevance": "medium",
-      "timestamp": "2026-12-04"
+      "timestamp": "2026-12-05"
     },
     {
       "id": "txsmartbuy-esbd",
@@ -41,7 +41,7 @@
       "sourceUrl": "https://www.txsmartbuy.gov/esbd",
       "category": "procurement",
       "relevance": "medium",
-      "timestamp": "2026-12-04",
+      "timestamp": "2026-12-05",
       "affectedStates": [
         "TX"
       ]
@@ -54,7 +54,7 @@
       "sourceUrl": "https://ohiobuys.ohio.gov/page.aspx/en/rfp/request_browse_public",
       "category": "procurement",
       "relevance": "low",
-      "timestamp": "2026-12-04",
+      "timestamp": "2026-12-05",
       "affectedStates": [
         "OH"
       ]
@@ -130,16 +130,6 @@
       "timestamp": "2026-11-10"
     },
     {
-      "id": "fr-2026-22743",
-      "title": "Medicare and Medicaid Programs; CY 2027 Payment Policies Under the Physician Fee Schedule and Other Changes to Part B Payment and Coverage Policies; Medicare Shared Savings Program Requirements; and M",
-      "summary": "This final rule addresses: changes to the physician fee schedule (PFS); other changes to Medicare Part B payment policies to ensure that payment systems are updated to reflect changes in medical practice, relative value of services, and changes in the statute; codification of est\u2026",
-      "source": "Federal Register (CMS)",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/11/09/2026-22743/medicare-and-medicaid-programs-cy-2027-payment-policies-under-the-physician-fee-schedule-and-other",
-      "category": "regulatory",
-      "relevance": "high",
-      "timestamp": "2026-11-09"
-    },
-    {
       "id": "fr-2026-22750",
       "title": "Calendar Year 2027 Home Health Prospective Payment System (HH PPS) Rate Update; Requirements for the HH Quality Reporting Program and the Expanded HH Value-Based Purchasing Model; Medicare Provider En",
       "summary": "This final rule sets forth routine updates to the Medicare home health payment rates in accordance with existing statutory and regulatory requirements. In addition, this final rule discusses the behavior adjustments and finalizes a temporary behavior adjustment. It also finalizes\u2026",
@@ -151,19 +141,19 @@
     }
   ],
   "national": {
-    "totalSignals": 14,
+    "totalSignals": 13,
     "byCategory": {
       "procurement": 3,
       "oig": 2,
-      "regulatory": 9
+      "regulatory": 8
     },
     "byRelevance": {
-      "high": 8,
+      "high": 7,
       "medium": 5,
       "low": 1
     }
   },
   "errors": {},
-  "updated": "2026-12-04T14:12:24.569635",
+  "updated": "2026-12-05T15:03:15.017089",
   "source": "aggregated"
 }
