@@ -8,30 +8,10 @@
       "sourceUrl": "https://www.hhs.texas.gov/business/contracting-hhs",
       "category": "procurement",
       "relevance": "high",
-      "timestamp": "2026-12-17",
+      "timestamp": "2026-12-18",
       "affectedStates": [
         "TX"
       ]
-    },
-    {
-      "id": "oig-portfolio-medicaid",
-      "title": "HHS OIG Medicaid Portfolio \u2014 active oversight docket",
-      "summary": "Browse current HHS OIG Medicaid audits, evaluations, and advisories. Scraper fell back; visit directly for the latest items.",
-      "source": "HHS OIG (portfolio page)",
-      "sourceUrl": "https://oig.hhs.gov/reports/",
-      "category": "oig",
-      "relevance": "medium",
-      "timestamp": "2026-12-17"
-    },
-    {
-      "id": "oig-workplan",
-      "title": "HHS OIG Work Plan \u2014 in-progress Medicaid items",
-      "summary": "The OIG Work Plan lists audits and evaluations underway; filter to Medicaid & CHIP for upcoming report drops.",
-      "source": "HHS OIG (work plan)",
-      "sourceUrl": "https://oig.hhs.gov/reports/work-plan/",
-      "category": "oig",
-      "relevance": "medium",
-      "timestamp": "2026-12-17"
     },
     {
       "id": "txsmartbuy-esbd",
@@ -41,7 +21,7 @@
       "sourceUrl": "https://www.txsmartbuy.gov/esbd",
       "category": "procurement",
       "relevance": "medium",
-      "timestamp": "2026-12-17",
+      "timestamp": "2026-12-18",
       "affectedStates": [
         "TX"
       ]
@@ -54,7 +34,7 @@
       "sourceUrl": "https://ohiobuys.ohio.gov/page.aspx/en/rfp/request_browse_public",
       "category": "procurement",
       "relevance": "low",
-      "timestamp": "2026-12-17",
+      "timestamp": "2026-12-18",
       "affectedStates": [
         "OH"
       ]
@@ -128,22 +108,92 @@
       "category": "regulatory",
       "relevance": "high",
       "timestamp": "2026-11-16"
+    },
+    {
+      "id": "oig-",
+      "title": "Puerto Rico Did Not Report and Refund 87 Percent of Medicaid Overpayments in Accordance With Federal Requirements",
+      "summary": "HHS Office of Inspector General report: Puerto Rico Did Not Report and Refund 87 Percent of Medicaid Overpayments in Accordance With Federal Requirements",
+      "source": "HHS OIG Reports",
+      "sourceUrl": "https://oig.hhs.gov/reports/all/2026/puerto-rico-did-not-report-and-refund-87-percent-of-medicaid-overpayments-in-accordance-with-federal-requirements/",
+      "category": "oig",
+      "relevance": "high",
+      "timestamp": ""
+    },
+    {
+      "id": "oig-",
+      "title": "Florida Made Over $47 Million in Unallowable Managed Care Capitation Payments on Behalf of Incarcerated Medicaid Enrollees",
+      "summary": "HHS Office of Inspector General report: Florida Made Over $47 Million in Unallowable Managed Care Capitation Payments on Behalf of Incarcerated Medicaid Enrollees",
+      "source": "HHS OIG Reports",
+      "sourceUrl": "https://oig.hhs.gov/reports/all/2026/florida-made-over-47-million-in-unallowable-managed-care-capitation-payments-on-behalf-of-incarcerated-medicaid-enrollees/",
+      "category": "oig",
+      "relevance": "high",
+      "timestamp": ""
+    },
+    {
+      "id": "oig-",
+      "title": "Office of Inspector General\u2019s Partnership With the State of Rhode Island, Office of the Auditor General: Auditor General\u2019s Report Provider Compliance with Opioid Treatment Program Requirements",
+      "summary": "HHS Office of Inspector General report: Office of Inspector General\u2019s Partnership With the State of Rhode Island, Office of the Auditor General: Auditor General\u2019s Report Provider Compliance with Opioid Treatment Program Requirements",
+      "source": "HHS OIG Reports",
+      "sourceUrl": "https://oig.hhs.gov/reports/all/2026/office-of-inspector-generals-partnership-with-the-state-of-rhode-island-office-of-the-auditor-general-auditor-generals-report-provider-compliance-with-opioid-treatment-program-requirements/",
+      "category": "oig",
+      "relevance": "high",
+      "timestamp": ""
+    },
+    {
+      "id": "oig-",
+      "title": "HRSA Made $658 Million in Potential Overpayments to Selected Providers Under Phase 3 of the Provider Relief Fund Program",
+      "summary": "HHS Office of Inspector General report: HRSA Made $658 Million in Potential Overpayments to Selected Providers Under Phase 3 of the Provider Relief Fund Program",
+      "source": "HHS OIG Reports",
+      "sourceUrl": "https://oig.hhs.gov/reports/all/2026/hrsa-made-658-million-in-potential-overpayments-to-selected-providers-under-phase-3-of-the-provider-relief-fund-program/",
+      "category": "oig",
+      "relevance": "high",
+      "timestamp": ""
+    },
+    {
+      "id": "oig-",
+      "title": "Louisiana Made Unallowable Managed Care Capitation Payments on Behalf of Incarcerated Medicaid Enrollees",
+      "summary": "HHS Office of Inspector General report: Louisiana Made Unallowable Managed Care Capitation Payments on Behalf of Incarcerated Medicaid Enrollees",
+      "source": "HHS OIG Reports",
+      "sourceUrl": "https://oig.hhs.gov/reports/all/2026/louisiana-made-unallowable-managed-care-capitation-payments-on-behalf-of-incarcerated-medicaid-enrollees/",
+      "category": "oig",
+      "relevance": "high",
+      "timestamp": ""
+    },
+    {
+      "id": "oig-",
+      "title": "Less Than 25 Percent of Medicaid Beneficiaries With Hepatitis C Received Treatment Within 6 Months",
+      "summary": "HHS Office of Inspector General report: Less Than 25 Percent of Medicaid Beneficiaries With Hepatitis C Received Treatment Within 6 Months",
+      "source": "HHS OIG Reports",
+      "sourceUrl": "https://oig.hhs.gov/reports/all/2026/less-than-25-percent-of-medicaid-beneficiaries-with-hepatitis-c-received-treatment-within-6-months/",
+      "category": "oig",
+      "relevance": "high",
+      "timestamp": ""
+    },
+    {
+      "id": "oig-",
+      "title": "Potential Vulnerabilities in CMS\u2019s Oversight of Medicare Providers\u2019 Billing of Selected Outpatient Drugs",
+      "summary": "HHS Office of Inspector General report: Potential Vulnerabilities in CMS\u2019s Oversight of Medicare Providers\u2019 Billing of Selected Outpatient Drugs",
+      "source": "HHS OIG Reports",
+      "sourceUrl": "https://oig.hhs.gov/reports/all/2026/potential-vulnerabilities-in-cmss-oversight-of-medicare-providers-billing-of-selected-outpatient-drugs/",
+      "category": "oig",
+      "relevance": "high",
+      "timestamp": ""
     }
   ],
   "national": {
-    "totalSignals": 12,
+    "totalSignals": 17,
     "byCategory": {
       "procurement": 3,
-      "oig": 2,
-      "regulatory": 7
+      "regulatory": 7,
+      "oig": 7
     },
     "byRelevance": {
-      "high": 7,
-      "medium": 4,
+      "high": 14,
+      "medium": 2,
       "low": 1
     }
   },
   "errors": {},
-  "updated": "2026-12-17T12:14:31.226210",
+  "updated": "2026-12-18T11:53:11.717251",
   "source": "aggregated"
 }
