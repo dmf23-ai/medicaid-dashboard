@@ -1,6 +1,16 @@
 {
   "signals": [
     {
+      "id": "fr-2026-25858",
+      "title": "Medicare Program; Inflation Reduction Act of 2022 (IRA) Medicare Drug Price Negotiation Program Final Guidance",
+      "summary": "The Centers for Medicare & Medicaid Services is announcing the availability of the final guidance for the Medicare Drug Price Negotiation Program regarding manufacturer effectuation of the maximum fair price in 2028 for the implementation of the Inflation Reduction Act of 2022 (I\u2026",
+      "source": "Federal Register (CMS)",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25858/medicare-program-inflation-reduction-act-of-2022-ira-medicare-drug-price-negotiation-program-final",
+      "category": "regulatory",
+      "relevance": "high",
+      "timestamp": "2026-12-21"
+    },
+    {
       "id": "hhsc-opportunities",
       "title": "Texas HHSC Procurement Opportunities portal",
       "summary": "Active solicitations and pre-procurement notices from Texas Health and Human Services Commission. Filter by Medicaid Operations / TMHP / STAR program.",
@@ -8,7 +18,7 @@
       "sourceUrl": "https://www.hhs.texas.gov/business/contracting-hhs",
       "category": "procurement",
       "relevance": "high",
-      "timestamp": "2026-12-18",
+      "timestamp": "2026-12-19",
       "affectedStates": [
         "TX"
       ]
@@ -21,7 +31,7 @@
       "sourceUrl": "https://www.txsmartbuy.gov/esbd",
       "category": "procurement",
       "relevance": "medium",
-      "timestamp": "2026-12-18",
+      "timestamp": "2026-12-19",
       "affectedStates": [
         "TX"
       ]
@@ -34,7 +44,7 @@
       "sourceUrl": "https://ohiobuys.ohio.gov/page.aspx/en/rfp/request_browse_public",
       "category": "procurement",
       "relevance": "low",
-      "timestamp": "2026-12-18",
+      "timestamp": "2026-12-19",
       "affectedStates": [
         "OH"
       ]
@@ -88,26 +98,6 @@
       "category": "regulatory",
       "relevance": "high",
       "timestamp": "2026-11-19"
-    },
-    {
-      "id": "fr-2026-23242",
-      "title": "Medicare, Medicaid, and Children's Health Insurance Programs: Announcement of the Extension and Modification of the Nationwide Temporary Moratorium on Enrollment of Hospices",
-      "summary": "This notice announces the extension and modification of the nationwide temporary moratorium on the enrollment of new Medicare hospices.",
-      "source": "Federal Register (CMS)",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/11/16/2026-23242/medicare-medicaid-and-childrens-health-insurance-programs-announcement-of-the-extension-and",
-      "category": "regulatory",
-      "relevance": "high",
-      "timestamp": "2026-11-16"
-    },
-    {
-      "id": "fr-2026-23241",
-      "title": "Medicare, Medicaid, and Children's Health Insurance Programs: Announcement of the Extension and Modification of the Nationwide Temporary Moratorium on Enrollment of Home Health Agencies (HHAs)",
-      "summary": "This notice announces the extension and modification of the nationwide temporary moratorium on the enrollment of new Medicare Home Health Agencies.",
-      "source": "Federal Register (CMS)",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/11/16/2026-23241/medicare-medicaid-and-childrens-health-insurance-programs-announcement-of-the-extension-and",
-      "category": "regulatory",
-      "relevance": "high",
-      "timestamp": "2026-11-16"
     },
     {
       "id": "oig-",
@@ -181,19 +171,19 @@
     }
   ],
   "national": {
-    "totalSignals": 17,
+    "totalSignals": 16,
     "byCategory": {
+      "regulatory": 6,
       "procurement": 3,
-      "regulatory": 7,
       "oig": 7
     },
     "byRelevance": {
-      "high": 14,
+      "high": 13,
       "medium": 2,
       "low": 1
     }
   },
   "errors": {},
-  "updated": "2026-12-18T11:53:11.717251",
+  "updated": "2026-12-19T11:23:09.370253",
   "source": "aggregated"
 }
