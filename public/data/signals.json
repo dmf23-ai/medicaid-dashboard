@@ -1,16 +1,6 @@
 {
   "signals": [
     {
-      "id": "fr-2026-26030",
-      "title": "Medicare and Medicaid Programs; Application From the Center for Improvement in Healthcare Quality for Continued Approval of Its Critical Access Hospital Accreditation Program",
-      "summary": "This notice acknowledges the receipt of an application from the Center for Improvement in Healthcare Quality for continued recognition as a national accrediting organization for Critical Access Hospitals that wish to participate in the Medicare or Medicaid programs.",
-      "source": "Federal Register (CMS)",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26030/medicare-and-medicaid-programs-application-from-the-center-for-improvement-in-healthcare-quality-for",
-      "category": "regulatory",
-      "relevance": "high",
-      "timestamp": "2026-12-22"
-    },
-    {
       "id": "hhsc-opportunities",
       "title": "Texas HHSC Procurement Opportunities portal",
       "summary": "Active solicitations and pre-procurement notices from Texas Health and Human Services Commission. Filter by Medicaid Operations / TMHP / STAR program.",
@@ -18,7 +8,7 @@
       "sourceUrl": "https://www.hhs.texas.gov/business/contracting-hhs",
       "category": "procurement",
       "relevance": "high",
-      "timestamp": "2026-12-22",
+      "timestamp": "2026-12-23",
       "affectedStates": [
         "TX"
       ]
@@ -31,7 +21,7 @@
       "sourceUrl": "https://www.txsmartbuy.gov/esbd",
       "category": "procurement",
       "relevance": "medium",
-      "timestamp": "2026-12-22",
+      "timestamp": "2026-12-23",
       "affectedStates": [
         "TX"
       ]
@@ -44,10 +34,20 @@
       "sourceUrl": "https://ohiobuys.ohio.gov/page.aspx/en/rfp/request_browse_public",
       "category": "procurement",
       "relevance": "low",
-      "timestamp": "2026-12-22",
+      "timestamp": "2026-12-23",
       "affectedStates": [
         "OH"
       ]
+    },
+    {
+      "id": "fr-2026-26030",
+      "title": "Medicare and Medicaid Programs; Application From the Center for Improvement in Healthcare Quality for Continued Approval of Its Critical Access Hospital Accreditation Program",
+      "summary": "This notice acknowledges the receipt of an application from the Center for Improvement in Healthcare Quality for continued recognition as a national accrediting organization for Critical Access Hospitals that wish to participate in the Medicare or Medicaid programs.",
+      "source": "Federal Register (CMS)",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26030/medicare-and-medicaid-programs-application-from-the-center-for-improvement-in-healthcare-quality-for",
+      "category": "regulatory",
+      "relevance": "high",
+      "timestamp": "2026-12-22"
     },
     {
       "id": "fr-2026-25858",
@@ -91,6 +91,16 @@
     },
     {
       "id": "oig-",
+      "title": "Pennsylvania Made at Least $35.5 Million in Unallowable Managed Care Capitation Payments on Behalf of Incarcerated Medicaid Enrollees",
+      "summary": "HHS Office of Inspector General report: Pennsylvania Made at Least $35.5 Million in Unallowable Managed Care Capitation Payments on Behalf of Incarcerated Medicaid Enrollees",
+      "source": "HHS OIG Reports",
+      "sourceUrl": "https://oig.hhs.gov/reports/all/2026/pennsylvania-made-at-least-355-million-in-unallowable-managed-care-capitation-payments-on-behalf-of-incarcerated-medicaid-enrollees/",
+      "category": "oig",
+      "relevance": "high",
+      "timestamp": ""
+    },
+    {
+      "id": "oig-",
       "title": "Puerto Rico Did Not Report and Refund 87 Percent of Medicaid Overpayments in Accordance With Federal Requirements",
       "summary": "HHS Office of Inspector General report: Puerto Rico Did Not Report and Refund 87 Percent of Medicaid Overpayments in Accordance With Federal Requirements",
       "source": "HHS OIG Reports",
@@ -128,52 +138,22 @@
       "category": "oig",
       "relevance": "high",
       "timestamp": ""
-    },
-    {
-      "id": "oig-",
-      "title": "Louisiana Made Unallowable Managed Care Capitation Payments on Behalf of Incarcerated Medicaid Enrollees",
-      "summary": "HHS Office of Inspector General report: Louisiana Made Unallowable Managed Care Capitation Payments on Behalf of Incarcerated Medicaid Enrollees",
-      "source": "HHS OIG Reports",
-      "sourceUrl": "https://oig.hhs.gov/reports/all/2026/louisiana-made-unallowable-managed-care-capitation-payments-on-behalf-of-incarcerated-medicaid-enrollees/",
-      "category": "oig",
-      "relevance": "high",
-      "timestamp": ""
-    },
-    {
-      "id": "oig-",
-      "title": "Less Than 25 Percent of Medicaid Beneficiaries With Hepatitis C Received Treatment Within 6 Months",
-      "summary": "HHS Office of Inspector General report: Less Than 25 Percent of Medicaid Beneficiaries With Hepatitis C Received Treatment Within 6 Months",
-      "source": "HHS OIG Reports",
-      "sourceUrl": "https://oig.hhs.gov/reports/all/2026/less-than-25-percent-of-medicaid-beneficiaries-with-hepatitis-c-received-treatment-within-6-months/",
-      "category": "oig",
-      "relevance": "high",
-      "timestamp": ""
-    },
-    {
-      "id": "oig-",
-      "title": "Potential Vulnerabilities in CMS\u2019s Oversight of Medicare Providers\u2019 Billing of Selected Outpatient Drugs",
-      "summary": "HHS Office of Inspector General report: Potential Vulnerabilities in CMS\u2019s Oversight of Medicare Providers\u2019 Billing of Selected Outpatient Drugs",
-      "source": "HHS OIG Reports",
-      "sourceUrl": "https://oig.hhs.gov/reports/all/2026/potential-vulnerabilities-in-cmss-oversight-of-medicare-providers-billing-of-selected-outpatient-drugs/",
-      "category": "oig",
-      "relevance": "high",
-      "timestamp": ""
     }
   ],
   "national": {
-    "totalSignals": 15,
+    "totalSignals": 13,
     "byCategory": {
-      "regulatory": 5,
       "procurement": 3,
-      "oig": 7
+      "regulatory": 5,
+      "oig": 5
     },
     "byRelevance": {
-      "high": 12,
+      "high": 10,
       "medium": 2,
       "low": 1
     }
   },
   "errors": {},
-  "updated": "2026-12-22T13:20:55.647795",
+  "updated": "2026-12-23T12:59:07.188254",
   "source": "aggregated"
 }
