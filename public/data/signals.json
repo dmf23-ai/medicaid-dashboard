@@ -8,7 +8,7 @@
       "sourceUrl": "https://www.hhs.texas.gov/business/contracting-hhs",
       "category": "procurement",
       "relevance": "high",
-      "timestamp": "2026-12-26",
+      "timestamp": "2026-12-27",
       "affectedStates": [
         "TX"
       ]
@@ -21,7 +21,7 @@
       "sourceUrl": "https://www.txsmartbuy.gov/esbd",
       "category": "procurement",
       "relevance": "medium",
-      "timestamp": "2026-12-26",
+      "timestamp": "2026-12-27",
       "affectedStates": [
         "TX"
       ]
@@ -34,7 +34,7 @@
       "sourceUrl": "https://ohiobuys.ohio.gov/page.aspx/en/rfp/request_browse_public",
       "category": "procurement",
       "relevance": "low",
-      "timestamp": "2026-12-26",
+      "timestamp": "2026-12-27",
       "affectedStates": [
         "OH"
       ]
@@ -144,6 +144,6 @@
     }
   },
   "errors": {},
-  "updated": "2026-12-26T12:17:12.842209",
+  "updated": "2026-12-27T12:31:47.024814",
   "source": "aggregated"
 }
