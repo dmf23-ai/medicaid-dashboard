@@ -1,27 +1,14 @@
 {
   "signals": [
     {
-      "id": "hhsc-opportunities",
-      "title": "Texas HHSC Procurement Opportunities portal",
-      "summary": "Active solicitations and pre-procurement notices from Texas Health and Human Services Commission. Filter by Medicaid Operations / TMHP / STAR program.",
-      "source": "Texas HHSC (Procurement)",
-      "sourceUrl": "https://www.hhs.texas.gov/business/contracting-hhs",
+      "id": "esbd-1",
+      "title": "Cubicle Installation at Health and Human Services at La Grange",
+      "summary": "Texas HHSC solicitation surfaced on the ESBD: Cubicle Installation at Health and Human Services at La Grange",
+      "source": "Texas ESBD (HHSC)",
+      "sourceUrl": "https://www.txsmartbuy.gov/esbd/HHS0018262",
       "category": "procurement",
       "relevance": "high",
-      "timestamp": "2026-12-27",
-      "affectedStates": [
-        "TX"
-      ]
-    },
-    {
-      "id": "txsmartbuy-esbd",
-      "title": "Texas Electronic State Business Daily (ESBD) \u2014 search portal",
-      "summary": "Statewide solicitation search. Filter by HHSC agency code and 'Medical Services' category for current Medicaid awards and renewals.",
-      "source": "Texas ESBD (TxSmartBuy)",
-      "sourceUrl": "https://www.txsmartbuy.gov/esbd",
-      "category": "procurement",
-      "relevance": "medium",
-      "timestamp": "2026-12-27",
+      "timestamp": "2026-12-28",
       "affectedStates": [
         "TX"
       ]
@@ -34,7 +21,7 @@
       "sourceUrl": "https://ohiobuys.ohio.gov/page.aspx/en/rfp/request_browse_public",
       "category": "procurement",
       "relevance": "low",
-      "timestamp": "2026-12-27",
+      "timestamp": "2026-12-28",
       "affectedStates": [
         "OH"
       ]
@@ -131,19 +118,18 @@
     }
   ],
   "national": {
-    "totalSignals": 12,
+    "totalSignals": 11,
     "byCategory": {
-      "procurement": 3,
+      "procurement": 2,
       "regulatory": 4,
       "oig": 5
     },
     "byRelevance": {
       "high": 10,
-      "medium": 1,
       "low": 1
     }
   },
   "errors": {},
-  "updated": "2026-12-27T12:31:47.024814",
+  "updated": "2026-12-28T15:23:34.736161",
   "source": "aggregated"
 }
